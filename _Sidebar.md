@@ -7,4 +7,6 @@
 
 - ### 설민
 
-- ### 아름
+- ### [아름의 고민과 해결](https://github.com/today-is-first/oneul/wiki/%EC%95%84%EB%A6%84%EC%9D%98-%EA%B3%A0%EB%AF%BC%EA%B3%BC-%ED%95%B4%EA%B2%B0)
+  - 결제 시스템 구현: PG 선택부터 데이터 저장 전략까지
+
